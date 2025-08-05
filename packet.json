@@ -1,0 +1,22 @@
+{
+  "name": "group-goals-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Group Goals Tracker",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "backend",
+    "goals",
+    "api"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
